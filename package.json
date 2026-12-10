@@ -17,6 +17,13 @@
     "engines": {
         "node": "^22.22.3 || ^24.15.0 || >=26.0.0"
     },
+    "allowScripts": {
+        "esbuild": false,
+        "@parcel/watcher": false,
+        "lmdb": false,
+        "msgpackr-extract": false,
+        "fsevents": false
+    },
     "dependencies": {
         "@angular/animations": "^22.3.0",
         "@angular/cdk": "^22.3.0",
