@@ -5,6 +5,10 @@ WORKDIR /app
 
 COPY package*.json ./
 
+RUN npm install --global "$(node -p "require('./package.json').packageManager")"
+
+COPY .npmrc ./
+
 RUN npm ci
 
 COPY . .

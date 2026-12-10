@@ -21,6 +21,7 @@ Webclient for the R2P Server that you find here: https://github.com/Schweizerisc
 ### Installation
 
 ```bash
+npm install --global "$(node -p "require('./package.json').packageManager")"
 npm install
 ```
 
